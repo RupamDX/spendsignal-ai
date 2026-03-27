@@ -1,0 +1,96 @@
+@import url('https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&family=JetBrains+Mono:wght@400;500&display=swap');
+
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+/* Base Styles */
+html {
+  scroll-behavior: smooth;
+}
+
+body {
+  background-color: #0b1120;
+  color: #cbd5e1;
+  font-family: 'Inter', system-ui, sans-serif;
+}
+
+/* Custom Scrollbar */
+::-webkit-scrollbar {
+  width: 8px;
+}
+
+::-webkit-scrollbar-track {
+  background: #111827;
+}
+
+::-webkit-scrollbar-thumb {
+  background: #1e293b;
+  border-radius: 4px;
+}
+
+::-webkit-scrollbar-thumb:hover {
+  background: #3b82f6;
+}
+
+/* Focus States for Accessibility */
+*:focus-visible {
+  outline: 2px solid #3b82f6;
+  outline-offset: 2px;
+}
+
+/* Selection */
+::selection {
+  background-color: rgba(59, 130, 246, 0.3);
+  color: #f1f5f9;
+}
+
+/* Utility Classes */
+@layer components {
+  .btn-primary {
+    @apply px-6 py-3 bg-signal-blue text-white font-semibold rounded-lg 
+           hover:bg-deep-blue transition-all duration-200 
+           focus:ring-2 focus:ring-signal-blue focus:ring-offset-2 focus:ring-offset-deep-space;
+  }
+  
+  .btn-secondary {
+    @apply px-6 py-3 border-2 border-signal-blue text-signal-blue font-semibold rounded-lg 
+           hover:bg-signal-blue/10 transition-all duration-200;
+  }
+  
+  .card {
+    @apply bg-elevated-dark border border-subtle-edge rounded-lg p-6;
+  }
+  
+  .input-field {
+    @apply w-full px-4 py-3 bg-subtle-edge border border-subtle-edge rounded-lg 
+           text-pure-light placeholder:text-muted 
+           focus:border-signal-blue focus:ring-1 focus:ring-signal-blue 
+           transition-all duration-200;
+  }
+  
+  .section-title {
+    @apply text-3xl md:text-4xl font-bold text-pure-light mb-4;
+  }
+  
+  .section-subtitle {
+    @apply text-lg text-soft-gray max-w-2xl;
+  }
+}
+
+/* Signal Badge Styles */
+.badge-stop {
+  @apply bg-stop-red/15 text-stop-red border border-stop-red/30;
+}
+
+.badge-fix {
+  @apply bg-fix-amber/15 text-fix-amber border border-fix-amber/30;
+}
+
+.badge-invest {
+  @apply bg-invest-green/15 text-invest-green border border-invest-green/30;
+}
+
+.badge-observe {
+  @apply bg-observe-gray/15 text-observe-gray border border-observe-gray/30;
+}

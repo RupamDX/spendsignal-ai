@@ -1,0 +1,6 @@
+# SpendSignal.ai Robots.txt
+User-agent: *
+Allow: /
+
+# Sitemap
+Sitemap: https://spendsignal.ai/sitemap.xml
